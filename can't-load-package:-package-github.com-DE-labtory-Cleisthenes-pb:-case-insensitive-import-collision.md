@@ -1,4 +1,3 @@
-## can't load package: package github.com/DE-labtory/Cleisthenes/pb: case-insensitive import collision
 
 ```
 $ if [ “$TRAVIS_PULL_REQUEST” != “false” ]; then bash ./travis/run_on_pull_requests.sh; fi
